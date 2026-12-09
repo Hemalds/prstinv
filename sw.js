@@ -1,4 +1,4 @@
-const CACHE_NAME = 'precast-invoice-v3';
+const CACHE_NAME = 'precast-invoice-v7';
 const ASSETS = [
   './',
   './index.html',
